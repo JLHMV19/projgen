@@ -1,0 +1,11 @@
+# build artifacts
+build/
+
+# generated test projects
+sandbox/
+
+# editor / OS noise
+*.swp
+*.swo
+*.log
+.DS_Store
